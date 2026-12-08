@@ -14,7 +14,7 @@ One line of advice for someone starting over, written by `main.py` to `/output/e
 python3 main.py
 ```
 
-Deterministic: no network, no randomness, the same bytes on every run. Output is 111 characters, within the 1–120 gate.
+Deterministic: no network, no randomness, the same bytes on every run. Output is 110 characters, within the 1–120 gate.
 
 ---
 
